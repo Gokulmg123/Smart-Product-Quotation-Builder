@@ -1,16 +1,26 @@
-# flut_intern
+ It is a responsive Flutter application designed to simplify the process of creating professional product or service quotations.
+Users can input client details and multiple line items with real-time calculations for discounts, tax, and totals — all displayed in a clean, printable preview layout.
 
-A new Flutter project.
+✨ Features
 
-## Getting Started
+Dynamic line item management (add or remove products/services easily)
 
-This project is a starting point for a Flutter application.
+Real-time calculations for per-item total, subtotal, and grand total
 
-A few resources to get you started if this is your first Flutter project:
+Supports both tax-inclusive and tax-exclusive pricing modes
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Responsive UI for mobile, tablet, and desktop screens
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Professional quote preview for presentation or printing
+
+Built with a clean, modular code structure following Flutter best practices
+
+🛠️ Tech Stack
+
+Framework: Flutter
+
+Language: Dart
+
+State Management: Stateful Widgets
+
+UI Design: Material Design principles
